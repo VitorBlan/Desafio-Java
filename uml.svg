@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="440" viewBox="0 0 910 440">
+  <defs>
+    <marker id="seta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto">
+      <polyline points="1,1 11,6 1,11" fill="none" stroke="#2b4c7e" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <rect width="910" height="440" fill="#ffffff"/>
+
+  <!-- ===== Program (pacote application) ===== -->
+  <text x="30" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6b7280">pacote application</text>
+  <rect x="30" y="40" width="250" height="94" fill="#ffffff" stroke="#2b4c7e" stroke-width="1.5"/>
+  <rect x="30" y="40" width="250" height="40" fill="#dbe7f5" stroke="#2b4c7e" stroke-width="1.5"/>
+  <text x="155" y="66" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2937">Program</text>
+  <line x1="30" y1="96" x2="280" y2="96" stroke="#2b4c7e" stroke-width="1.5"/>
+  <text x="40" y="120" font-family="Consolas, Menlo, monospace" font-size="13" fill="#1f2937" text-decoration="underline">+ main(args: String[]): void</text>
+
+  <!-- ===== Dependencia: Program usa Account ===== -->
+  <line x1="280" y1="87" x2="359" y2="87" stroke="#2b4c7e" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#seta)"/>
+  <text x="320" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#2b4c7e">«usa»</text>
+
+  <!-- ===== Account (pacote entities) ===== -->
+  <text x="360" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6b7280">pacote entities</text>
+  <rect x="360" y="40" width="520" height="336" fill="#ffffff" stroke="#2b4c7e" stroke-width="1.5"/>
+  <rect x="360" y="40" width="520" height="40" fill="#dbe7f5" stroke="#2b4c7e" stroke-width="1.5"/>
+  <text x="620" y="66" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2937">Account</text>
+
+  <!-- atributos -->
+  <g font-family="Consolas, Menlo, monospace" font-size="13" fill="#1f2937">
+    <text x="372" y="104">- numero: int</text>
+    <text x="372" y="126">- titular: String</text>
+    <text x="372" y="148">- saldo: double</text>
+  </g>
+  <line x1="360" y1="162" x2="880" y2="162" stroke="#2b4c7e" stroke-width="1.5"/>
+
+  <!-- metodos -->
+  <g font-family="Consolas, Menlo, monospace" font-size="13" fill="#1f2937">
+    <text x="372" y="186">+ Account(numero: int, titular: String)</text>
+    <text x="372" y="208">+ Account(numero: int, titular: String, depositoInicial: double)</text>
+    <text x="372" y="230">+ getNumber(): int</text>
+    <text x="372" y="252">+ getHolder(): String</text>
+    <text x="372" y="274">+ setHolder(titular: String): void</text>
+    <text x="372" y="296">+ getBalance(): double</text>
+    <text x="372" y="318">+ deposit(valor: double): void</text>
+    <text x="372" y="340">+ withdraw(valor: double): void</text>
+    <text x="372" y="362">+ toString(): String</text>
+  </g>
+
+  <!-- ===== Legenda ===== -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#4b5563">
+    <text x="30" y="412">Legenda:   - privado   |   + publico   |   sublinhado = static   |   seta tracejada = uma classe usa a outra</text>
+  </g>
+</svg>
