@@ -11,42 +11,48 @@ public class Program {
 
 		Locale.setDefault(Locale.US);
 		Scanner sc = new Scanner(System.in);
-		Account account;
+		Account conta;
 
-		System.out.print("Enter account number: ");
-		int number = sc.nextInt();
-		System.out.print("Enter account holder: ");
+		System.out.print("Digite o numero da conta: ");
+		int numero = sc.nextInt();
+
+		System.out.print("Digite o titular da conta: ");
 		sc.nextLine();
-		String holder = sc.nextLine();
-		System.out.print("Is there an initial deposit (y/n)? ");
-		char response = sc.next().charAt(0);
-		if (response == 'y') {
-			System.out.print("Enter initial deposit value: ");
-			double initialDeposit = sc.nextDouble();
-			account = new Account(number, holder, initialDeposit);
+
+		String titular = sc.nextLine();
+		System.out.print("Havera deposito inicial (s/n)? ");
+		char resposta = sc.next().charAt(0);
+		if (resposta == 's' || resposta == 'S') {
+
+			System.out.print("Digite o valor do deposito inicial: ");
+			double depositoInicial = sc.nextDouble();
+
+			conta = new Account(numero, titular, depositoInicial);
+		} else {
+
+			conta = new Account(numero, titular);
+
 		}
-		else {
-			account = new Account(number, holder);
-		}
-		
+
 		System.out.println();
-		System.out.println("Account data:");
-		System.out.println(account);
-		
+		System.out.println("Dados da conta:");
+		System.out.println(conta.toString());
+
 		System.out.println();
-		System.out.print("Enter a deposit value: ");
-		double depositValue = sc.nextDouble();
-		account.deposit(depositValue);
-		System.out.println("Updated account data:");
-		System.out.println(account);
-		
+		System.out.print("Digite um valor para deposito: ");
+		double valorDeposito = sc.nextDouble();
+		conta.deposit(valorDeposito);
+
+
+		System.out.println("Dados da conta atualizados:");
+		System.out.println(conta.toString());
+
 		System.out.println();
-		System.out.print("Enter a withdraw value: ");
-		double withdrawValue = sc.nextDouble();
-		account.withdraw(withdrawValue);
-		System.out.println("Updated account data:");
-		System.out.println(account);
-		
+		System.out.print("Digite um valor para saque: ");
+		double valorSaque = sc.nextDouble();
+		conta.withdraw(valorSaque);
+
+
 		sc.close();
 	}
 }
